@@ -1,0 +1,186 @@
+*{
+    margin: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-style: oblique;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap:30px;
+}
+nav  ul li a{
+    text-decoration: none;
+    color: black;
+    font-weight: 100;
+    position: sticky;
+}
+.hero-content{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    font-weight: 500;
+
+}button{
+    padding: 20px;
+    background-color: rgb(246, 102, 6);
+    border-radius: 7px;
+}
+nav{
+    position: relative;
+    padding:20px 40px;
+    width: 85%;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+}.as{
+    background-image: url("https://png.pngtree.com/background/20211215/original/pngtree-3d-daily-travel-items-picture-image_1451426.jpg");
+    background-size: cover;
+    background-position: center;
+    position: sticky;
+    background-color:rgb(254, 192, 48); ;
+}
+h2{
+    text-align: center;
+}.az{
+    background-color: rgb(254, 192, 48);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+}
+.destinations {
+  padding: 60px 10%;
+  text-align: center;
+   background-color: rgb(254, 192, 48);
+
+}
+#ww{
+  padding-top: 30px;
+}
+
+
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 50px;
+  padding-top: 20px;
+}
+
+.card {
+  background: rgb(247, 214, 114);
+  border-radius: 10px;
+  
+  
+}
+
+
+.card h3 {
+  margin: 15px 0;
+  color: #222;
+}.card p {
+  padding: 0 15px 20px;
+  color: #555;
+  font-size: 0.9rem;
+}
+.form{
+  border: 2px solid;
+  width: 350px;
+  height: 530px;
+  background-color: azure;
+}
+.we{
+  font-weight: 200px;
+
+}
+.about{
+  background-color: blanchedalmond;
+  padding: 50px;
+}
+.ss{
+  font-size: medium;
+  font-weight: 50px;
+
+}.bookings{
+   padding-bottom: 118px;
+  text-align: center;
+  padding-top: 50px;
+  
+}
+.books{
+ display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+footer{
+  text-align: center;
+  width: 100%;
+  bottom: 0;
+  padding-bottom: 0%;
+
+
+}
+.contact1{
+  padding-top: 100px;
+  padding-left:  50px;
+ 
+}
+.contact2{
+  padding-left: 50px;
+}
+.contact3{
+  padding-top: 20px;
+  padding-left: 50px;
+  
+}
+.gr{
+  background-color:  rgb(247, 214, 114);
+}
+.greet{
+  padding-top: 250px;
+}
+.India{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  padding-bottom: 20px;
+} 
+.imgs{
+  background-color: blanchedalmond;
+}
+.cnt{
+  padding-bottom: 200px;
+}
+.ii{
+  padding-bottom: 20px;
+}
+.bt{
+  padding: 10px;
+    background-color: rgb(246, 102, 6);
+    border-radius: 2px;
+    position: relative;
+    left: 160px;
+}
+.card1{
+  text-align: center;
+}
+button:hover{
+    background-color:rgb(255, 170, 44); ;
+}
+  .india2{
+    display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  padding-bottom: 20px;
+  padding-left: 20px;
+  }
+  .Explore{
+     border: 2px solid;
+  width: 150px;
+  height: 100px;
+  border-radius: 8px;
+  background-color: antiquewhite;
+  }
+  .ex{
+    padding-left: 50px;
+  }
